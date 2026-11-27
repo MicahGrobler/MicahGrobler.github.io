@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Micah Grobler | Financial Analyst Portfolio</title>
+<meta name="description" content="Six financial analysis projects by Micah Grobler: equity research, FP&A, credit risk, treasury, internal audit and global currency markets.">
+<style>
+:root{color-scheme:light;--bg:#f4f6f9;--surface:#fff;--surface-2:#f8f9fb;--border:#e3e7ee;--text:#191919;--text-2:#5b6472;--text-3:#9aa3b0;
+--accent:#1f3864;--accent-2:#257de0;--hero1:#13264a;--hero2:#1f3864;--pos:#257de0;--neg:#ec4647;--s1:#257de0;--s1-l:#9dc8f7;--s2:#f47230;--s3:#00b894;--s4:#f2a600;
+--shadow:0 1px 2px rgba(16,24,40,.06),0 1px 3px rgba(16,24,40,.08)}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#111318;--surface:#191b21;--surface-2:#20232a;--border:#2c3038;--text:#efefef;--text-2:#a8b0bc;--text-3:#6f7885;
+--accent:#9dc3ff;--accent-2:#338ced;--hero1:#0b1426;--hero2:#16284a;--pos:#338ced;--neg:#eb6263;--s1:#338ced;--s1-l:#1b64be;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--shadow:none}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:56px 0 46px}
+.hero .top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#9fb6dc;font-weight:650}
+.theme{white-space:nowrap;font:inherit;font-size:13px;color:#dbe5f5;background:transparent;border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:6px 11px;cursor:pointer}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.05;margin:14px 0 6px;letter-spacing:-.02em;font-weight:780}
+.role{font-size:clamp(17px,2.2vw,21px);color:#c9d6ec;margin:0 0 18px}
+.lead{max-width:760px;color:#c9d6ec;margin:0}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.facts span{font-size:13px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16)}
+.jump{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:30px}
+.jump a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.3}
+.jump a b{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9fb6dc;margin-bottom:2px}
+.jump a:hover{background:rgba(255,255,255,.08)}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:-22px 0 8px;position:relative}
+.how div{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow);font-size:13.5px;color:var(--text-2)}
+.how b{display:block;color:var(--text);font-size:14px;margin-bottom:2px}
+.how .chip{display:inline-block;padding:0 6px;border-radius:4px;font-weight:700}
+h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-2);margin:38px 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.proj{background:var(--surface);border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow);padding:22px;display:flex;flex-direction:column;scroll-margin-top:16px}
+.ph{display:flex;align-items:center;gap:10px;font-size:12px}
+.ph .num{font-weight:800;color:var(--text-3);font-variant-numeric:tabular-nums}
+.ph .tag{font-weight:700;color:var(--accent-2);text-transform:uppercase;letter-spacing:.08em}
+.ph .ind{margin-left:auto;color:var(--text-2);background:var(--surface-2);border:1px solid var(--border);border-radius:999px;padding:2px 9px}
+.proj h3{font-size:21px;margin:8px 0 4px;letter-spacing:-.01em}
+.desc{color:var(--text-2);font-size:14px;margin:0 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.k{background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:10px 12px}
+.kv{font-size:20px;font-weight:750;font-variant-numeric:tabular-nums;color:var(--accent);letter-spacing:-.01em}
+:root[data-theme="dark"] .kv{color:#e6eefc}
+.kl{font-size:11.5px;color:var(--text-2);line-height:1.3;margin-top:2px}
+figure{margin:16px 0 6px}
+svg{width:100%;height:auto;display:block;overflow:visible}
+svg text{font-size:9px;fill:var(--text-2);font-family:inherit}
+figcaption{font-size:12px;color:var(--text-3);margin-top:6px}
+.inside{margin:10px 0 12px;padding-left:18px;font-size:13.5px;color:var(--text-2)}
+.inside li{margin:2px 0}
+.skills{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.skills span{font-size:12px;border:1px solid var(--border);border-radius:999px;padding:3px 9px;color:var(--text-2)}
+.actions{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px}
+.btn{font-size:13.5px;font-weight:650;text-decoration:none;border:1px solid var(--border);color:var(--text);border-radius:9px;padding:9px 14px;background:var(--surface)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .btn.primary{background:var(--accent-2);border-color:var(--accent-2)}
+.btn:hover{filter:brightness(1.08)}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}
+.panel{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px;box-shadow:var(--shadow)}
+.panel h3{margin:0 0 8px;font-size:16px}
+.panel p,.panel li{color:var(--text-2);font-size:14px}
+.panel ul{padding-left:18px;margin:0}
+.skillgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;font-size:13.5px;color:var(--text-2)}
+.skillgrid b{color:var(--text);font-weight:650}
+footer{margin-top:44px;border-top:1px solid var(--border);padding:24px 0 40px;color:var(--text-2);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media (max-width:980px){.jump{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:860px){.grid,.about,.how{grid-template-columns:1fr}.how{margin-top:16px}}
+@media (max-width:520px){.wrap{padding:0 16px}.jump{grid-template-columns:repeat(2,1fr)}.kpis{grid-template-columns:1fr 1fr 1fr}.kv{font-size:16px}.proj{padding:18px}}
+@media print{.theme{display:none}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="top"><span class="eyebrow">Financial Analyst Portfolio</span><button class="theme" id="theme" type="button">◐ Dark mode</button></div>
+  <h1>Micah Grobler</h1>
+  <p class="role">Financial analysis · Equity research · Modeling</p>
+  <p class="lead">Six end-to-end projects covering the core jobs of a financial analyst, each in a different industry. Every model is a working Excel file with live formulas, documented sources and assumptions, and built-in integrity checks, so you can open it, change an input and watch the analysis respond.</p>
+  <div class="facts"><span>Finance student · Grand Canyon University · Graduating June 2027</span><span>6 projects · 6 industries</span><span>Data as of November 2026</span></div>
+  <nav class="jump">
+    <a href="#equity"><b>01 Equity</b>Celsius DCF &amp; rating</a>
+    <a href="#fpa"><b>02 FP&amp;A</b>Budget vs. actual</a>
+    <a href="#credit"><b>03 Credit</b>Scoring &amp; stress test</a>
+    <a href="#treasury"><b>04 Treasury</b>13-week cash flow</a>
+    <a href="#audit"><b>05 Audit</b>Disbursement testing</a>
+    <a href="#fx"><b>06 Markets</b>Currency monitor</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+  <div class="how">
+    <div><b>Start on the Summary tab</b>Each workbook opens on a one-page summary with the key numbers, charts and takeaways.</div>
+    <div><b>Change a <span class="chip" style="color:#0000ff;background:#fff;border:1px solid #d0d7e2">blue</span> input</b>Blue cells are inputs. Everything else is a formula, so the whole model re-calculates.</div>
+    <div><b>Check the Notes tab</b>Sources, methodology and integrity checks. Every model's checks read "ALL OK".</div>
+  </div>
+  <h2>Projects</h2>
+  <div class="grid">
+<article class="proj" id="equity">
+  <div class="ph"><span class="num">01</span><span class="tag">Equity Research</span><span class="ind">Real company · Beverages</span></div>
+  <h3>Celsius Holdings (NASDAQ: CELH)</h3>
+  <p class="desc">Initiating coverage of the energy-drink maker after a ~50% drawdown. A DCF built from SEC filings, bear/base/bull scenarios, peer comps and a rating.</p>
+  <div class="kpis"><div class="k"><div class="kv">BUY</div><div class="kl">Rating</div></div><div class="k"><div class="kv">$33.77</div><div class="kl">12-month price target</div></div><div class="k"><div class="kv">+16%</div><div class="kl">vs $29.18 close</div></div></div>
+  <figure><svg viewBox="0 -2 320 114" role="img" aria-label="Revenue, FY2024A to 2028E ($mm)"><rect x="0.0" y="63.7" width="59.2" height="30.3" rx="2" fill="var(--s1)"><title>FY24A: 1,355.6</title></rect><text x="29.6" y="107" text-anchor="middle">FY24A</text><rect x="65.2" y="37.7" width="59.2" height="56.3" rx="2" fill="var(--s1)"><title>FY25A: 2,515.3</title></rect><text x="94.8" y="107" text-anchor="middle">FY25A</text><rect x="130.4" y="22.3" width="59.2" height="71.7" rx="2" fill="var(--s1-l)"><title>26E: 3,205.4</title></rect><text x="160.0" y="107" text-anchor="middle">26E</text><rect x="195.6" y="15.1" width="59.2" height="78.9" rx="2" fill="var(--s1-l)"><title>27E: 3,526.0</title></rect><text x="225.2" y="107" text-anchor="middle">27E</text><rect x="260.8" y="8.0" width="59.2" height="86.0" rx="2" fill="var(--s1-l)"><title>28E: 3,843.3</title></rect><text x="290.4" y="107" text-anchor="middle">28E</text></svg><figcaption>Revenue, FY2024A to 2028E ($mm)</figcaption></figure>
+  <ul class="inside"><li>5-year DCF with WACC build and terminal value cross-check</li><li>Preferred-stock conversion logic for PepsiCo&#x27;s $1.1B stake</li><li>Sensitivity grids, 3-scenario valuation, football field</li><li>Peer comps: CELH at 12.2x EV/EBITDA vs 24.7x median</li></ul>
+  <div class="skills"><span>DCF</span><span>WACC</span><span>Comps</span><span>SEC filings</span><span>Scenario analysis</span></div>
+  <div class="actions"><a class="btn primary" href="files/Grobler_CELH_Equity_Research.xlsx" download>Download model (.xlsx)</a></div>
+</article>
+<article class="proj" id="fpa">
+  <div class="ph"><span class="num">02</span><span class="tag">FP&A</span><span class="ind">Fictional · B2B SaaS</span></div>
+  <h3>Lumenvale Software</h3>
+  <p class="desc">Three-year analysis, a driver-based FY2026 budget, ten months of actuals, budget-vs-actual variance and a 10+2 rolling forecast.</p>
+  <div class="kpis"><div class="k"><div class="kv">$95.2M</div><div class="kl">FY2026 revenue outlook</div></div><div class="k"><div class="kv">-0.7%</div><div class="kl">Outlook vs budget</div></div><div class="k"><div class="kv">27%</div><div class="kl">Rule of 40</div></div></div>
+  <figure><svg viewBox="0 -2 320 114" role="img" aria-label="Monthly revenue: budget (dashed) vs actual + forecast"><polyline points="0.0,99.0 29.1,92.6 58.2,85.5 87.3,78.1 116.4,70.6 145.5,62.6 174.5,54.9 203.6,47.3 232.7,39.0 261.8,30.2 290.9,21.0 320.0,11.0" fill="none" stroke="var(--text-3)" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 4"/><polyline points="0.0,97.6 29.1,92.1 58.2,85.2 87.3,81.0 116.4,75.5 145.5,67.9 174.5,60.4 203.6,53.2 232.7,45.1 261.8,32.7 290.9,25.4 320.0,15.6" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round" /></svg><figcaption>Monthly revenue: budget (dashed) vs actual + forecast</figcaption></figure>
+  <ul class="inside"><li>ARR roll-forward driving revenue; headcount driving cost</li><li>Month selector: monthly and YTD variance with F/U flags</li><li>EBITDA bridge from budget to actual</li><li>SaaS metrics: NRR, CAC payback, sales efficiency</li></ul>
+  <div class="skills"><span>Budgeting</span><span>Forecasting</span><span>Variance analysis</span><span>SaaS metrics</span></div>
+  <div class="actions"><a class="btn primary" href="files/Grobler_FPA_Lumenvale_Software.xlsx" download>Download model (.xlsx)</a></div>
+</article>
+<article class="proj" id="credit">
+  <div class="ph"><span class="num">03</span><span class="tag">Credit Risk</span><span class="ind">Fictional · Community bank</span></div>
+  <h3>Cedar Ridge Community Bank</h3>
+  <p class="desc">250 commercial loans scored on a seven-factor scorecard, sized with PD × LGD × EAD and stress-tested against a severe recession.</p>
+  <div class="kpis"><div class="k"><div class="kv">$449M</div><div class="kl">Exposure at default</div></div><div class="k"><div class="kv">0.66%</div><div class="kl">1-year expected loss</div></div><div class="k"><div class="kv">10.8%</div><div class="kl">CET1 after severe stress</div></div></div>
+  <figure><svg viewBox="0 -2 320 114" role="img" aria-label="Exposure by risk rating, 1 (strongest) to 10"><rect x="0.0" y="57.5" width="26.6" height="36.5" rx="2" fill="var(--s1)"><title>1: 47,085.5</title></rect><text x="13.3" y="107" text-anchor="middle">1</text><rect x="32.6" y="8.0" width="26.6" height="86.0" rx="2" fill="var(--s1)"><title>2: 111,064.5</title></rect><text x="45.9" y="107" text-anchor="middle">2</text><rect x="65.2" y="10.7" width="26.6" height="83.3" rx="2" fill="var(--s1)"><title>3: 107,629.5</title></rect><text x="78.5" y="107" text-anchor="middle">3</text><rect x="97.8" y="16.0" width="26.6" height="78.0" rx="2" fill="var(--s1)"><title>4: 100,689.0</title></rect><text x="111.1" y="107" text-anchor="middle">4</text><rect x="130.4" y="61.4" width="26.6" height="32.6" rx="2" fill="var(--s1)"><title>5: 42,063.5</title></rect><text x="143.7" y="107" text-anchor="middle">5</text><rect x="163.0" y="81.0" width="26.6" height="13.0" rx="2" fill="var(--s1)"><title>6: 16,828.0</title></rect><text x="176.3" y="107" text-anchor="middle">6</text><rect x="195.6" y="86.7" width="26.6" height="7.3" rx="2" fill="var(--s4)"><title>7: 9,423.5</title></rect><text x="208.9" y="107" text-anchor="middle">7</text><rect x="228.2" y="89.8" width="26.6" height="4.2" rx="2" fill="var(--neg)"><title>8: 5,364.0</title></rect><text x="241.5" y="107" text-anchor="middle">8</text><rect x="260.8" y="89.1" width="26.6" height="4.9" rx="2" fill="var(--neg)"><title>9: 6,300.0</title></rect><text x="274.1" y="107" text-anchor="middle">9</text><rect x="293.4" y="91.8" width="26.6" height="2.2" rx="2" fill="var(--neg)"><title>10: 2,833.0</title></rect><text x="306.7" y="107" text-anchor="middle">10</text></svg><figcaption>Exposure by risk rating, 1 (strongest) to 10</figcaption></figure>
+  <ul class="inside"><li>Table-driven scorecard: weights and grids are editable</li><li>Concentration limits, HHI and CRE-to-capital test</li><li>Auto-generated watchlist (26 loans) and top-10 exposures</li><li>Three-scenario stress test with capital impact</li></ul>
+  <div class="skills"><span>Credit scoring</span><span>Expected loss</span><span>Stress testing</span><span>Portfolio analysis</span></div>
+  <div class="actions"><a class="btn primary" href="files/Grobler_Credit_Risk_Cedar_Ridge_Bank.xlsx" download>Download model (.xlsx)</a></div>
+</article>
+<article class="proj" id="treasury">
+  <div class="ph"><span class="num">04</span><span class="tag">Treasury</span><span class="ind">Fictional · Manufacturing</span></div>
+  <h3>Ironbridge Industrial Components</h3>
+  <p class="desc">A 13-week direct cash forecast through the holiday shutdown, with revolver draws, borrowing base, liquidity ratios and covenant headroom.</p>
+  <div class="kpis"><div class="k"><div class="kv">$22.6M</div><div class="kl">Lowest liquidity, 13 weeks</div></div><div class="k"><div class="kv">1.35x</div><div class="kl">Fixed charge coverage</div></div><div class="k"><div class="kv">$9.1M</div><div class="kl">Working-capital cash opportunity</div></div></div>
+  <figure><svg viewBox="0 -2 320 114" role="img" aria-label="Total liquidity (green) and ending cash (blue), weeks 1-13"><polyline points="0.0,17.3 26.7,11.0 53.3,22.3 80.0,15.7 106.7,27.0 133.3,21.8 160.0,26.5 186.7,22.5 213.3,24.4 240.0,24.6 266.7,28.8 293.3,24.8 320.0,26.5" fill="none" stroke="var(--s3)" stroke-width="2" stroke-linejoin="round" /><polyline points="0.0,83.4 26.7,77.2 53.3,83.4 80.0,76.9 106.7,83.4 133.3,75.9 160.0,78.3 186.7,74.1 213.3,79.1 240.0,82.3 266.7,83.4 293.3,79.5 320.0,81.1" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round" /></svg><figcaption>Total liquidity (green) and ending cash (blue), weeks 1-13</figcaption></figure>
+  <ul class="inside"><li>AR aging + collection-curve waterfall for receipts</li><li>Automatic revolver draw / sweep, no circular references</li><li>Cash conversion cycle and working-capital levers</li><li>6-year debt schedule, maturity ladder and covenant tests</li></ul>
+  <div class="skills"><span>Cash forecasting</span><span>Liquidity</span><span>Debt management</span><span>Covenants</span></div>
+  <div class="actions"><a class="btn primary" href="files/Grobler_Treasury_Ironbridge_Industrial.xlsx" download>Download model (.xlsx)</a></div>
+</article>
+<article class="proj" id="audit">
+  <div class="ph"><span class="num">05</span><span class="tag">Internal Audit</span><span class="ind">Fictional · Restaurants</span></div>
+  <h3>Harbor &amp; Vine Restaurant Group</h3>
+  <p class="desc">100% of 1,090 quarterly payments run through formula-driven tests, reconciled to the bank and written up as formal audit findings.</p>
+  <div class="kpis"><div class="k"><div class="kv">57</div><div class="kl">Payments flagged</div></div><div class="k"><div class="kv">$30.9K</div><div class="kl">Duplicate payments</div></div><div class="k"><div class="kv">$44.4K</div><div class="kl">Suspected ghost vendor</div></div></div>
+  <figure><svg viewBox="0 -2 320 114" role="img" aria-label="Exceptions by test: duplicates, SoD, limits, thresholds and more"><rect x="0.0" y="70.1" width="30.2" height="23.9" rx="2" fill="var(--s2)"><title>Dup: 5.0</title></rect><text x="15.1" y="107" text-anchor="middle">Dup</text><rect x="36.2" y="84.4" width="30.2" height="9.6" rx="2" fill="var(--s2)"><title>2nd ID: 2.0</title></rect><text x="51.3" y="107" text-anchor="middle">2nd ID</text><rect x="72.4" y="74.9" width="30.2" height="19.1" rx="2" fill="var(--s2)"><title>Near: 4.0</title></rect><text x="87.6" y="107" text-anchor="middle">Near</text><rect x="108.7" y="51.0" width="30.2" height="43.0" rx="2" fill="var(--s2)"><title>SoD: 9.0</title></rect><text x="123.8" y="107" text-anchor="middle">SoD</text><rect x="144.9" y="74.9" width="30.2" height="19.1" rx="2" fill="var(--s2)"><title>Limit: 4.0</title></rect><text x="160.0" y="107" text-anchor="middle">Limit</text><rect x="181.1" y="8.0" width="30.2" height="86.0" rx="2" fill="var(--s2)"><title>&lt;$5K: 18.0</title></rect><text x="196.2" y="107" text-anchor="middle">&lt;$5K</text><rect x="217.3" y="65.3" width="30.2" height="28.7" rx="2" fill="var(--s2)"><title>Split: 6.0</title></rect><text x="232.4" y="107" text-anchor="middle">Split</text><rect x="253.6" y="70.1" width="30.2" height="23.9" rx="2" fill="var(--s2)"><title>Wknd: 5.0</title></rect><text x="268.7" y="107" text-anchor="middle">Wknd</text><rect x="289.8" y="65.3" width="30.2" height="28.7" rx="2" fill="var(--s2)"><title>Round: 6.0</title></rect><text x="304.9" y="107" text-anchor="middle">Round</text></svg><figcaption>Exceptions by test: duplicates, SoD, limits, thresholds and more</figcaption></figure>
+  <ul class="inside"><li>Duplicate, near-duplicate and cross-vendor duplicate tests</li><li>Segregation of duties, approval limits, split invoices</li><li>Bank-to-GL reconciliation that closes to $0.00</li><li>Benford&#x27;s law analysis and six formal findings</li></ul>
+  <div class="skills"><span>Reconciliation</span><span>Fraud analytics</span><span>Internal controls</span><span>Benford&#x27;s law</span></div>
+  <div class="actions"><a class="btn primary" href="files/Grobler_Internal_Audit_Harbor_Vine.xlsx" download>Download model (.xlsx)</a></div>
+</article>
+<article class="proj" id="fx">
+  <div class="ph"><span class="num">06</span><span class="tag">Global Markets</span><span class="ind">Real data · 22 currencies</span></div>
+  <h3>Global Currency Monitor</h3>
+  <p class="desc">An interactive tracker comparing every major currency against every other: 26 years of Federal Reserve data, today&#x27;s rankings and 1- and 5-year projections.</p>
+  <div class="kpis"><div class="k"><div class="kv">KRW</div><div class="kl">Strongest vs USD, 1Y (+9.7%)</div></div><div class="k"><div class="kv">BRL</div><div class="kl">Weakest vs USD, 1Y (-10.4%)</div></div><div class="k"><div class="kv">22×22</div><div class="kl">Cross-rate matrix</div></div></div>
+  <figure><svg viewBox="0 -2 320 114" role="img" aria-label="1-year change vs the US dollar, strongest to weakest"><rect x="0.0" y="9.3" width="9.5" height="45.7" rx="2" fill="var(--pos)"><title>KRW: 9.7</title></rect><rect x="15.5" y="24.5" width="9.5" height="30.5" rx="2" fill="var(--pos)"><title>CNY: 6.5</title></rect><rect x="31.0" y="33.7" width="9.5" height="21.3" rx="2" fill="var(--pos)"><title>NOK: 4.5</title></rect><rect x="46.6" y="41.1" width="9.5" height="13.9" rx="2" fill="var(--pos)"><title>AUD: 3.0</title></rect><rect x="62.1" y="48.4" width="9.5" height="6.6" rx="2" fill="var(--pos)"><title>SGD: 1.4</title></rect><rect x="77.6" y="49.7" width="9.5" height="5.3" rx="2" fill="var(--pos)"><title>MYR: 1.1</title></rect><rect x="93.1" y="54.1" width="9.5" height="1.0" rx="2" fill="var(--pos)"><title>GBP: 0.2</title></rect><rect x="108.7" y="55.0" width="9.5" height="3.2" rx="2" fill="var(--neg)"><title>HKD: -0.7</title></rect><rect x="124.2" y="55.0" width="9.5" height="4.0" rx="2" fill="var(--neg)"><title>JPY: -0.9</title></rect><rect x="139.7" y="55.0" width="9.5" height="6.5" rx="2" fill="var(--neg)"><title>ZAR: -1.4</title></rect><rect x="155.2" y="55.0" width="9.5" height="7.6" rx="2" fill="var(--neg)"><title>CAD: -1.6</title></rect><rect x="170.8" y="55.0" width="9.5" height="9.3" rx="2" fill="var(--neg)"><title>NZD: -2.0</title></rect><rect x="186.3" y="55.0" width="9.5" height="16.0" rx="2" fill="var(--neg)"><title>MXN: -3.4</title></rect><rect x="201.8" y="55.0" width="9.5" height="19.1" rx="2" fill="var(--neg)"><title>CHF: -4.1</title></rect><rect x="217.3" y="55.0" width="9.5" height="20.2" rx="2" fill="var(--neg)"><title>INR: -4.3</title></rect><rect x="232.9" y="55.0" width="9.5" height="20.4" rx="2" fill="var(--neg)"><title>THB: -4.3</title></rect><rect x="248.4" y="55.0" width="9.5" height="22.6" rx="2" fill="var(--neg)"><title>EUR: -4.8</title></rect><rect x="263.9" y="55.0" width="9.5" height="22.9" rx="2" fill="var(--neg)"><title>DKK: -4.9</title></rect><rect x="279.4" y="55.0" width="9.5" height="24.8" rx="2" fill="var(--neg)"><title>TWD: -5.3</title></rect><rect x="295.0" y="55.0" width="9.5" height="30.8" rx="2" fill="var(--neg)"><title>SEK: -6.5</title></rect><rect x="310.5" y="55.0" width="9.5" height="49.0" rx="2" fill="var(--neg)"><title>BRL: -10.4</title></rect><line x1="0" x2="320" y1="55.0" y2="55.0" stroke="var(--text-3)" stroke-width="1"/></svg><figcaption>1-year change vs the US dollar, strongest to weakest</figcaption></figure>
+  <ul class="inside"><li>Pick any base currency and period; everything re-bases</li><li>Indexed history since 2000 with market-event markers</li><li>Interest-rate-parity forwards with volatility cones</li><li>Companion Excel workbook with the same math in formulas</li></ul>
+  <div class="skills"><span>FX</span><span>Data visualization</span><span>JavaScript</span><span>Interest rate parity</span></div>
+  <div class="actions"><a class="btn primary" href="currency-monitor.html">Open interactive tracker →</a><a class="btn" href="files/Grobler_Currency_Monitor_Data.xlsx" download>Download workbook (.xlsx)</a></div>
+</article>
+  </div>
+  <h2>About</h2>
+  <div class="about">
+    <div class="panel"><h3>What this portfolio shows</h3>
+      <p>Each project mirrors a real analyst deliverable: a research note with a rating, a monthly variance pack, a credit review, a liquidity forecast, an audit report and a markets dashboard. The fictional companies are built on realistic, internally consistent data so the analysis has a story to find. Celsius and the currency data are real.</p>
+      <p>The goal throughout: simple on the surface, with the full detail one click away.</p></div>
+    <div class="panel"><h3>Skills demonstrated</h3>
+      <div class="skillgrid"><span><b>Valuation</b> DCF, WACC, comps</span><span><b>Planning</b> budgets, forecasts</span><span><b>Credit</b> PD/LGD/EAD, stress tests</span><span><b>Treasury</b> cash, liquidity, covenants</span><span><b>Audit</b> reconciliation, controls</span><span><b>Markets</b> FX, rate parity</span><span><b>Excel</b> INDEX/MATCH, SUMPRODUCT, scenarios</span><span><b>Communication</b> findings &amp; recommendations</span></div></div>
+  </div>
+</div></main>
+<footer><div class="wrap"><span>© 2026 Micah Grobler</span><span>Celsius Holdings and FX data are real (public filings and Federal Reserve H.10). Lumenvale, Cedar Ridge, Ironbridge and Harbor &amp; Vine are fictional. For educational purposes; not investment advice.</span></div></footer>
+<script>
+(function(){var d=document.documentElement,b=document.getElementById("theme");
+try{var t=localStorage.getItem("gcm-theme");if(t)d.dataset.theme=t;}catch(e){}
+if(!d.dataset.theme&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)d.dataset.theme="dark";
+function lab(){b.textContent=d.dataset.theme==="dark"?"◑ Light mode":"◐ Dark mode";}lab();
+b.onclick=function(){d.dataset.theme=d.dataset.theme==="dark"?"light":"dark";try{localStorage.setItem("gcm-theme",d.dataset.theme);}catch(e){}lab();};})();
+</script>
+</body>
+</html>
